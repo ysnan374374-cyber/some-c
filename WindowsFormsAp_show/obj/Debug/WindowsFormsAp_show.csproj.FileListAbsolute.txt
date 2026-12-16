@@ -1,0 +1,11 @@
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\WindowsFormsAp_show\bin\Debug\WindowsFormsAp_show.exe.config
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\WindowsFormsAp_show\bin\Debug\WindowsFormsAp_show.exe
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\WindowsFormsAp_show\bin\Debug\WindowsFormsAp_show.pdb
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\WindowsFormsAp_show\obj\Debug\WindowsFormsAp_show.csproj.AssemblyReference.cache
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\WindowsFormsAp_show\obj\Debug\WindowsFormsAp_show.csproj.SuggestedBindingRedirects.cache
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\WindowsFormsAp_show\obj\Debug\WindowsFormsAp_show.Form1.resources
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\WindowsFormsAp_show\obj\Debug\WindowsFormsAp_show.Properties.Resources.resources
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\WindowsFormsAp_show\obj\Debug\WindowsFormsAp_show.csproj.GenerateResource.cache
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\WindowsFormsAp_show\obj\Debug\WindowsFormsAp_show.csproj.CoreCompileInputs.cache
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\WindowsFormsAp_show\obj\Debug\WindowsFormsAp_show.exe
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\WindowsFormsAp_show\obj\Debug\WindowsFormsAp_show.pdb

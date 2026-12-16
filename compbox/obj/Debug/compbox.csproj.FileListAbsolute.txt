@@ -1,0 +1,11 @@
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\compbox\bin\Debug\compbox.exe.config
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\compbox\bin\Debug\compbox.exe
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\compbox\bin\Debug\compbox.pdb
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\compbox\obj\Debug\compbox.csproj.AssemblyReference.cache
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\compbox\obj\Debug\compbox.csproj.SuggestedBindingRedirects.cache
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\compbox\obj\Debug\compbox.Form1.resources
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\compbox\obj\Debug\compbox.Properties.Resources.resources
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\compbox\obj\Debug\compbox.csproj.GenerateResource.cache
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\compbox\obj\Debug\compbox.csproj.CoreCompileInputs.cache
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\compbox\obj\Debug\compbox.exe
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\compbox\obj\Debug\compbox.pdb

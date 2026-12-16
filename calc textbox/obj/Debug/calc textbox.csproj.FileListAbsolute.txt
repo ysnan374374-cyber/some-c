@@ -1,0 +1,11 @@
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\calc textbox\bin\Debug\calc textbox.exe.config
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\calc textbox\bin\Debug\calc textbox.exe
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\calc textbox\bin\Debug\calc textbox.pdb
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\calc textbox\obj\Debug\calc textbox.csproj.AssemblyReference.cache
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\calc textbox\obj\Debug\calc textbox.csproj.SuggestedBindingRedirects.cache
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\calc textbox\obj\Debug\calc_textbox.Form1.resources
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\calc textbox\obj\Debug\calc_textbox.Properties.Resources.resources
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\calc textbox\obj\Debug\calc textbox.csproj.GenerateResource.cache
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\calc textbox\obj\Debug\calc textbox.csproj.CoreCompileInputs.cache
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\calc textbox\obj\Debug\calc textbox.exe
+C:\Users\Engineer_OSAMA\Desktop\LEARN_c#\calc textbox\obj\Debug\calc textbox.pdb
